@@ -1,0 +1,15 @@
+name: Q1 Push Info
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "Repo: $GITHUB_REPOSITORY"
+          echo "SHA: $GITHUB_SHA"
