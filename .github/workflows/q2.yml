@@ -1,0 +1,16 @@
+name: Q2 Failure Handling
+
+on: [push]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Status step
+        run: |
+          echo "Checking status..."
+          exit 1
+
+      - name: Handle failure
+        if: failure()
+        run: echo "Handling failure"
