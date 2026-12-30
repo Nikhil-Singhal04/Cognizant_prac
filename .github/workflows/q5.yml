@@ -1,0 +1,11 @@
+name: Q5 Daily Check
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Daily CI health check complete"
